@@ -4,6 +4,7 @@ All notable changes, generated from Conventional Commits.
 - complete threat narrative scanner (Days 2-7)
 - complete threat narrative scanner (Days 2-7)
 - complete threat narrative scanner (Days 2-7)
+- complete threat narrative scanner (Days 2-7)
 - add changelog generator fallback
 - add commit guardian CLI wrapper
 - add AI Commit Guardian package
@@ -20,6 +21,7 @@ All notable changes, generated from Conventional Commits.
 - install app requirements in CI so pytest can import Flask
 
 ## Documentation
+- update CHANGELOG.md [skip ci]
 - update CHANGELOG.md [skip ci]
 - update CHANGELOG.md [skip ci]
 - update CHANGELOG.md [skip ci]

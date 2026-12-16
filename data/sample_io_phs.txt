@@ -1,0 +1,10 @@
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+eth                                      frames:6 bytes:734
+  ip                                     frames:6 bytes:734
+    tcp                                  frames:6 bytes:734
+      http                               frames:4 bytes:612
+      ssh                                frames:2 bytes:122
+===================================================================
